@@ -4,6 +4,8 @@ Interface web de inteligência geoespacial e monitoramento urbano: mapa interati
 
 **Demo:** https://matheuscarvalhofarias.github.io/skyviewer/
 
+![Skyviewer — acesso à plataforma](docs/screenshot.png)
+
 ## Stack
 
 - HTML, CSS e JavaScript puro (módulos por domínio: `layers.js`, `security.js`, `models3d.js`, `camerafilters.js`, `imagery.js`, `social.js`)
